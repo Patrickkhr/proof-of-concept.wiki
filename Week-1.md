@@ -91,6 +91,121 @@ link: https://www.figma.com/design/o0pSibJB5oxjsQr1KqYXRR/anwb-piket-designn?t=n
 
 # Bouwen ⚒
 
+Routes en data voor de overzicht pagina en voor de piket planner pagina.
+
+```js
+
+/*** Routes & data ***/
+// Maak een GET route voor de index
+// Stap 1
+app.get('/', function(request, response) {
+  response.render('index')
+})
+
+// Stap 2
+app.get('/overzicht', function(request, response) {
+  Promise.all([
+  fetchJson('https://fdnd-agency.directus.app/items/anwb_persons'),
+  fetchJson('https://fdnd-agency.directus.app/items/anwb_roles')
+  ]).then(([personData, roleData]) => {
+    response.render('overzicht', {
+      person: personData.data,
+      role: roleData.data
+    })
+  });
+})
+
+app.get('/piket_planner', function(request, response) {
+  Promise.all([
+  fetchJson('https://fdnd-agency.directus.app/items/anwb_persons'),
+  fetchJson('https://fdnd-agency.directus.app/items/anwb_roles')
+  ]).then(([personData, roleData]) => {
+    response.render('piket_planner', {
+      person: personData.data,
+      role: roleData.data
+    })
+  });
+})
+
+```
+
+Kalender en buttons gemaakt voor de overzicht pagina.
+
+```html
+
+<article class="kalender-buttons">
+      <div>
+        <h2 class="month"></h2>
+      </div>
+      <div>
+        <button class="prev"><</button>
+        <button class="today">Today</button>
+        <button class="next">></button>
+      </div>
+      <div>
+        <select name="kalender" id="kalender-select">
+          <option value="Piket planner">Piket planner</option>
+          <option value="Vakantie planner">Vakantie planner</option>
+        </select>
+      </div>
+    </article>
+    <article class="kalender">
+      <div class="weekdagen">
+        <div class="dag">Ma</div>
+        <div class="dag">Di</div>
+        <div class="dag">Wo</div>
+        <div class="dag">Do</div>
+        <div class="dag">Vr</div>
+        <div class="dag">Za</div>
+        <div class="dag">Zo</div>
+      </div>
+      <template id="day-template">
+        <div class="dag">
+          <div class="datum"></div>
+        </div>
+      </template>
+      <template id="event-template">
+        <div class="event"></div>
+      </template>
+      <div class="dagen">
+      </div>
+    </article>
+
+```
+
+Grid css gemaakt voor de verschillende blokken op de overzicht pagina 
+
+```css
+
+main.overzicht .container {  
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  gap: var(--spacing-2);
+  grid-auto-flow: row;
+  grid-template-areas:
+    "welkom"
+    "kalender-buttons"
+    "kalender"
+    "diensten";
+  height: auto;
+  padding-block: var(--spacing-2);
+  max-width: 1440px;
+  margin: auto;
+}
+
+```
+
 # Integreren ✈️
 
-# Testen ✅ 
+Live zetten
+Ik ga mijn website live gezet met behulp van render:
+
+Op de Render website:
+* Klik op new +;
+* Kies Web Service;
+* Build en deploy from vanuit je Git repository;
+* Connect je repository;
+* Volg de aangegeven stappen;
+* Deploy je website en ga live
+
