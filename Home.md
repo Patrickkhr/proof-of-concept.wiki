@@ -1,6 +1,8 @@
 Welcome to the proof-of-concept wiki!
 
 ### DLC
+
+In kaart brengen van mijn ontwikkeling door middel van post-its en dlc
 <img width="787" alt="image" src="https://github.com/Patrickkhr/proof-of-concept/assets/143999685/b3be89a2-9579-438c-bf96-b9039393daeb">
 
 
