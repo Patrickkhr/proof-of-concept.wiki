@@ -68,7 +68,18 @@ De relatie tussen dit project en andere ANWB projecten is dat de werknemers van 
 Stuur ons gerust een mail als er iets niet klopt of nog mist.  
 
 Met vriendelijke groet,  
-HVA Frontend Design en Development.  
+HVA Frontend Design en Development.
+
+## Vragen
+
+**Q: Moet er ook een overzicht zijn van hoeveel dagen een werknemer is ingepland?**    
+A: Dat vinden we wel een goed idee, het is voor nu nog geen must maar als dat lukt en je daar de tijd voor hebt.
+
+**Q: Hoeveel verschillende rollen zijn er?**  
+A: Er zijn vijf verschillende rollen maar de rollen kunnen jullie straks uit de api ophalen.
+
+**Q: Ik denk dat het handig is om de vakantie planner en de piket planner gescheiden van elkaar te houden en dat je met filters de verschillende planningen kunt bekijken.**   
+A: Ik denk dat het goed is om de planningen gescheiden te houden maar er moet wel een "error message" komen als je een werknemer indeelt wanneer hij in de planning als afwezig staat.  
 
 # Ontwerpen 🎨
 
