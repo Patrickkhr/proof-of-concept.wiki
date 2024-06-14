@@ -96,3 +96,7 @@ Op de Render website:
 
  ### 4. Testen met gebruikers.
 Tijdens het testen was het voor de gebruiker duidelijk dat hij zijn volgende dienst kon inplannen door de tekst en door het plusje op de pagina. Op de piket planner pagina was de datum input iets te groot maar de velden waren duidelijk voor wat je er moest invullen, in de kalender was het duidelijk welk event en rol er waren toegevoegd alleen als er teveel events in de kalender staan wordt het minder goed zichtbaar voor de rest was het wel duidelijk.
+
+## Performance test
+
+<img width="510" alt="image" src="https://github.com/Patrickkhr/proof-of-concept/assets/143999685/1bac073c-a596-432b-b2e4-7cc773b3b1ca">
