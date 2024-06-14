@@ -220,3 +220,7 @@ Op de Render website:
 * Volg de aangegeven stappen;
 * Deploy je website en ga live
 
+# Testen ✅ 
+
+<img width="510" alt="image" src="https://github.com/Patrickkhr/proof-of-concept/assets/143999685/596558d5-625a-4e8d-b27d-e1c20cd80c64">
+
