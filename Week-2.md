@@ -77,3 +77,22 @@ Op de Render website:
 * Deploy je website en ga live
 
 # Testen ✅ 
+
+ ## Usertest
+ ### 1. Taken om te testen
+ * Je wilt je volgende dienst/piket inplannen
+ * Je wilt de vakantie planning bekijken
+ * Je wilt de diensten van de volgende maand alvast bekijken.
+
+
+ ### 2. Taken in scenario’s : 
+ Je wilt je volgende dienst inplannen. 
+ Je bent benieuwd welke datums nog vrij zijn in de vakantie planning.  
+ Je bent benieuwd welke diensten al zijn ingepland voor de volgende maand
+ 
+
+ ### 3. Proef testen van de scenario’s.
+ Ik heb mijn scenario’s laten lezen door medestudenten en kreeg als feedback dat de scenario’s duidelijk waren.
+
+ ### 4. Testen met gebruikers.
+Tijdens het testen was het voor de gebruiker duidelijk dat hij zijn volgende dienst kon inplannen door de tekst en door het plusje op de pagina. Op de piket planner pagina was de datum input iets te groot maar de velden waren duidelijk voor wat je er moest invullen, in de kalender was het duidelijk welk event en rol er waren toegevoegd alleen als er teveel events in de kalender staan wordt het minder goed zichtbaar voor de rest was het wel duidelijk.
