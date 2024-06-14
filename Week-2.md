@@ -86,8 +86,8 @@ Op de Render website:
 
 
  ### 2. Taken in scenario’s : 
- Je wilt je volgende dienst inplannen. 
- Je bent benieuwd welke datums nog vrij zijn in de vakantie planning.  
+ Je wilt je volgende dienst inplannen.  
+ Je bent benieuwd welke datums nog vrij zijn in de vakantie planning.    
  Je bent benieuwd welke diensten al zijn ingepland voor de volgende maand
  
 
