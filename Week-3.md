@@ -83,6 +83,11 @@ Op de Render website:
 
 # Testen ✅ 
 
+HTML Validator:
+
+<img width="1361" alt="image" src="https://github.com/Patrickkhr/proof-of-concept/assets/143999685/3e397ec9-5714-49f6-8479-74ebadc8d29f">
+
+
 Mobile:  
 <img width="433" alt="image" src="https://github.com/Patrickkhr/proof-of-concept/assets/143999685/f0f47094-7794-416e-ad4c-1bd11cb3b922">
 
