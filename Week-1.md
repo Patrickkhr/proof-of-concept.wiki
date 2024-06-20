@@ -184,7 +184,7 @@ Kalender en buttons gemaakt voor de overzicht pagina.
 
 ```
 
-Grid css gemaakt voor de verschillende blokken op de overzicht pagina 
+### De layout van de blokken gemaakt met grid en mobile first ontworpen voor de verschillende secties op de overzicht pagina 
 
 ```css
 
@@ -203,6 +203,23 @@ main.overzicht .container {
   padding-block: var(--spacing-2);
   max-width: 1440px;
   margin: auto;
+}
+
+```
+
+``` css 
+
+@media screen and (min-width: 768px) {
+
+  main.overzicht .container {  
+    padding-inline: var(--spacing-1);
+    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-areas:
+      "welkom diensten"
+      "kalender-buttons kalender-buttons"
+      "kalender kalender";
+  }
+
 }
 
 ```
