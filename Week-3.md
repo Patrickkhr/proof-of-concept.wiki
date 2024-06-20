@@ -5,6 +5,66 @@ Nieuwe schetsen gemaakt voor de werknemers overzicht pagina in de huisstijl van 
 
 # Bouwen ⚒
 
+Ook heb ik een overlay gemaakt die wordt weergegeven als je op de kalender klikt en dan kan je je piket inplannen, ik heb dit gemaakt met :target ipv javascript zodat de overlay altijd werkt ook als javascript uit staat.
+
+``` ejs
+
+      <div id="piket-overlay" class="piket-overlay">
+        <a href="#" class="close-overlay"></a>
+        <form method="post" action="/plan_piket">
+          <label for="eventDate">Vul de datum in</label>
+          <input type="date" name="eventDate" id="eventDate" required>
+          <label for="eventDescription">Selecteer de medewerker</label>
+          <select name="eventDescription" id="eventDescription" required>
+            <% person.forEach(person => { %>
+              <option value="<%= person.name %>"><%= person.name %></option>
+            <% }); %>
+          </select>
+          <label for="roleSelect">Selecteer de rol</label>
+          <select name="roleSelect" id="roleSelect" required>
+            <% role.forEach(role => { %>
+              <option value="<%= role.id %>"><%= role.role %></option>
+            <% }); %>
+          </select>
+          <button type="submit" id="addEventBtn">Plan piket</button>
+        </form>
+      </div>
+
+```
+https://github.com/Patrickkhr/proof-of-concept/blob/cb47ad48f2a344aaa639390dd93a33fee583e6d0/views/overzicht.ejs#L83-L102  
+
+``` css
+
+/* Piket-overlay Start */
+#piket-overlay {
+  opacity: 0;
+  position: absolute;
+  top: -1000px; /* Keep it at the top when open */
+  right: 0;
+  left: 0;
+  height: 100vh;
+  transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  z-index: 999;
+}
+
+
+#piket-overlay:target {
+  position: fixed;
+  opacity: 1;
+  top: 0; /* Keep it at the top when open */
+  right: 0;
+  left: 0;
+  height: 100vh;
+  transform: translateY(0);
+  transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  z-index: 999;
+}
+
+```
+https://github.com/Patrickkhr/proof-of-concept/blob/cb47ad48f2a344aaa639390dd93a33fee583e6d0/public/styles.css#L431-L455
+
 Werknemers overzicht gemaakt en de werknemers worden ingeladen via een partial
 
 https://github.com/Patrickkhr/proof-of-concept/blob/a44ec645994a3c3328b21afdbb2b4adef4ee3043/views/profiel.ejs#L1-L18
