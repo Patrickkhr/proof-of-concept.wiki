@@ -5,6 +5,8 @@ Nieuwe schetsen gemaakt voor de werknemers overzicht pagina in de huisstijl van 
 
 # Bouwen ⚒
 
+### Enhanced overlay.   
+
 Ook heb ik een overlay gemaakt die wordt weergegeven als je op de kalender klikt en dan kan je je piket inplannen, ik heb dit gemaakt met :target ipv javascript zodat de overlay altijd werkt ook als javascript uit staat.
 
 ``` ejs
@@ -65,6 +67,8 @@ https://github.com/Patrickkhr/proof-of-concept/blob/cb47ad48f2a344aaa639390dd93a
 ```
 https://github.com/Patrickkhr/proof-of-concept/blob/cb47ad48f2a344aaa639390dd93a33fee583e6d0/public/styles.css#L431-L455
 
+### content inladen met gebruik van partials
+
 Werknemers overzicht gemaakt en de werknemers worden ingeladen via een partial
 
 https://github.com/Patrickkhr/proof-of-concept/blob/a44ec645994a3c3328b21afdbb2b4adef4ee3043/views/profiel.ejs#L1-L18
@@ -112,6 +116,9 @@ https://github.com/Patrickkhr/proof-of-concept/blob/a44ec645994a3c3328b21afdbb2b
         }
 
 ```
+
+### Het inplannen van een piket pleasurable maken door de datum voor de gebruiker in te vullen wanneer er op de dag van de kalender wordt geklikt.
+
 Ik heb een eventListener click gemaakt waarbij de geselecteerde datum toegevoegd wordt aan het input veld. Eerst wordt de tijd naar een string  in de UTC tijd daarna wordt de huidige datum toegevoegd aan het input veld.  
 https://github.com/Patrickkhr/proof-of-concept/blob/a44ec645994a3c3328b21afdbb2b4adef4ee3043/public/script.js#L167-L171
 
